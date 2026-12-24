@@ -1,0 +1,4 @@
+django>=5.0
+django-cors-headers>=4.0
+numpy>=1.26
+python-dotenv>=1.0
